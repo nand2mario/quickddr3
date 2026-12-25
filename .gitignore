@@ -1,0 +1,16 @@
+# Gowin EDA synthesis / PnR outputs
+**/impl/
+*.fs
+*.bin
+*.binx
+*.vg
+*.pr
+*.db
+*.timing_paths
+*.gprj.user
+
+# Simulation outputs
+*.vvp
+*.vcd
+*.fst
+*.lxt2
